@@ -1,4 +1,4 @@
-# Положите в .github/workflows/build.yml рядом с project.zip в корне репозитория
+# Положите в .github/workflows/ рядом с project.zip в корне репозитория
 name: Build
 
 on:
